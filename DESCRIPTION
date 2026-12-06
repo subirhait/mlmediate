@@ -1,0 +1,44 @@
+Package: mlmediate
+Type: Package
+Title: Aggregation Distortion Diagnostics for Mediation Analysis
+Version: 0.1.0
+Authors@R: 
+    person("Subir", "Hait", email = "haitsubi@msu.edu",
+           role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0009-0004-9871-9677"))
+Description: Diagnoses what a pooled or aggregated indirect effect estimates
+    in multilevel, longitudinal, and high-dimensional mediation analysis.
+    Product-of-coefficients analyses often collapse structure: clustered
+    data are pooled across levels, repeated measures are pooled across
+    persons and occasions, and many mediators are collapsed into one
+    score. Each operation can change the mediated estimand rather than only
+    its precision. For clustered data, the package gives the pooled
+    within-between weight identities, an exact split of aggregation
+    distortion into nonlinearity and weight-mismatch parts, the two-weight
+    design surface, sharp design bounds, and design-standardized indirect
+    effects with cluster bootstrap inference (Hait, 2026
+    <doi:10.48550/arXiv.2609.29685>). For panel data, it gives
+    horizon-specific within-between projections, structural impulse
+    responses, and closed-form risk-window drift for serially correlated
+    person means. For many mediators, it gives the exposure information
+    retained by a mediator score, its minimax adequacy loss, the Cauchy
+    adequacy profile under spherical outcome benchmarks, and paired
+    influence-function inference for the realized aggregation gap. The
+    functions audit existing estimators; they do not replace causal
+    identification assumptions.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: en-US
+Depends: R (>= 3.6.0)
+Imports: stats, graphics, grDevices, tools
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+LazyData: true
+URL: https://github.com/subirhait/mlmediate
+BugReports: https://github.com/subirhait/mlmediate/issues
+NeedsCompilation: no
+Packaged: 2026-12-06 16:07:27 UTC; root
+Author: Subir Hait [aut, cre, cph] (<https://orcid.org/0009-0004-9871-9677>)
+Maintainer: Subir Hait <haitsubi@msu.edu>
+Config/roxygen2/version: 8.1.1

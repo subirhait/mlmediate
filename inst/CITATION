@@ -1,0 +1,28 @@
+bibentry(
+  bibtype = "Manual",
+  title = "{mlmediate}: Aggregation Distortion Diagnostics for Mediation Analysis",
+  author = person("Subir", "Hait"),
+  year = "2026",
+  note = "R package version 0.1.0",
+  url = "https://github.com/subirhait/mlmediate",
+  textVersion = paste(
+    "Hait, S. (2026). mlmediate: Aggregation Distortion Diagnostics for",
+    "Mediation Analysis. R package version 0.1.0.",
+    "https://github.com/subirhait/mlmediate"
+  )
+)
+
+bibentry(
+  bibtype = "Misc",
+  title = "Aggregation Distortion in Multilevel Mediation: Estimand Geometry, Design Dependence, and Diagnostics",
+  author = person("Subir", "Hait"),
+  year = "2026",
+  eprint = "2609.29685",
+  archivePrefix = "arXiv",
+  doi = "10.48550/arXiv.2609.29685",
+  textVersion = paste(
+    "Hait, S. (2026). Aggregation distortion in multilevel mediation:",
+    "Estimand geometry, design dependence, and diagnostics.",
+    "arXiv:2609.29685. doi:10.48550/arXiv.2609.29685"
+  )
+)
