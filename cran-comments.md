@@ -5,9 +5,10 @@ This is a new release.
 ## Test environments
 
 * Windows 11 x64, R 4.6.0 (local): 0 errors | 0 warnings | 0 notes
-* win-builder, R-devel: 0 errors | 0 warnings | 1 note
+* win-builder, R-devel (2026-11-17 r90926): 0 errors | 0 warnings | 1 note
 * mac-builder, macOS arm64, R 4.6.1: 0 errors | 0 warnings | 0 notes
-* Ubuntu 24.04, R 4.3.3: 0 errors | 0 warnings | 1 note
+* GitHub Actions: macOS (release), Windows (release), Ubuntu (devel,
+  release, oldrel-1): all passed
 
 ## R CMD check results
 
@@ -16,6 +17,10 @@ This is a new release.
 * checking CRAN incoming feasibility ... NOTE
   Maintainer: 'Subir Hait <haitsubi@msu.edu>'
   New submission
+  Possibly misspelled words in DESCRIPTION: Hait, estimand
+
+  'Hait' is the author's surname in a citation. 'estimand' is a
+  standard statistical term (the quantity an analysis targets).
 
 ## Notes for the reviewer
 
